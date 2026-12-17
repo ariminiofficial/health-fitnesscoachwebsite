@@ -9,6 +9,7 @@ import WellnessQuiz from './components/WellnessQuiz';
 import TransformationSection from './components/TransformationSection';
 import BusinessCard3D from './components/BusinessCard3D';
 import FooterAndFloatingCTA from './components/FooterAndFloatingCTA';
+import CanvasErrorBoundary from './components/CanvasErrorBoundary';
 
 export default function App() {
   const [theme, setTheme] = useState('dark');
@@ -112,11 +113,13 @@ export default function App() {
             </div>
 
             {/* Interactive 3D Vitality Core */}
-            <VitalityGlobe3D
-              theme={theme}
-              selectedZoneId={selectedZoneId}
-              onSelectZone={setSelectedZoneId}
-            />
+            <CanvasErrorBoundary fallbackTitle="3D Vitality Core">
+              <VitalityGlobe3D
+                theme={theme}
+                selectedZoneId={selectedZoneId}
+                onSelectZone={setSelectedZoneId}
+              />
+            </CanvasErrorBoundary>
           </div>
         </section>
 

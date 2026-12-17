@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { MEAL_PLANS, BRAND } from '../data/coachingData';
 import MacroOrbit3D from './MacroOrbit3D';
+import CanvasErrorBoundary from './CanvasErrorBoundary';
 import { Clock, UtensilsCrossed, MessageCircle } from 'lucide-react';
 
 export default function MealPlanPreview({ theme }) {
@@ -38,7 +39,9 @@ export default function MealPlanPreview({ theme }) {
       <div className="grid lg:grid-cols-12 gap-8 items-start">
         {/* Left: 3D Macro Orbit */}
         <div className="lg:col-span-5 space-y-4">
-          <MacroOrbit3D activePlan={activePlan} theme={theme} />
+          <CanvasErrorBoundary fallbackTitle="3D Macro Balance Sphere">
+            <MacroOrbit3D activePlan={activePlan} theme={theme} />
+          </CanvasErrorBoundary>
           <div
             className="p-5 rounded-2xl border space-y-3"
             style={{ backgroundColor: 'var(--bg-card)', borderColor: 'var(--border-card)' }}
