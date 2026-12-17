@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Lato', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Lora', Georgia, Cambria, serif;
+  --font-script: 'Kalam', 'Segoe Print', cursive;
+}
+
+/* Midnight Gold Theme (Inspired by Front of Card) */
+[data-theme="dark"] {
+  --bg-primary: #101214;
+  --bg-secondary: #171a1e;
+  --bg-card: #1d2126;
+  --bg-elevated: #23282e;
+  --text-primary: #f6f4ef;
+  --text-secondary: #b9bec7;
+  --text-muted: #848b96;
+  --accent-gold: #e5b454;
+  --accent-gold-bright: #f4cf7b;
+  --accent-emerald: #2fb373;
+  --accent-emerald-deep: #154d32;
+  --accent-terracotta: #d95d39;
+  --border-subtle: rgba(229, 180, 84, 0.2);
+  --border-card: rgba(255, 255, 255, 0.08);
+  --glow-hero: radial-gradient(circle at 60% 35%, rgba(229, 180, 84, 0.14), rgba(47, 179, 115, 0.08) 45%, transparent 72%);
+}
+
+/* Botanical Emerald Theme (Inspired by Back of Card) */
+[data-theme="light"] {
+  --bg-primary: #f7f9f6;
+  --bg-secondary: #eef3ec;
+  --bg-card: #ffffff;
+  --bg-elevated: #f2f6f0;
+  --text-primary: #143625;
+  --text-secondary: #375746;
+  --text-muted: #5d7868;
+  --accent-gold: #c68d23;
+  --accent-gold-bright: #dba234;
+  --accent-emerald: #175c3c;
+  --accent-emerald-deep: #0f3f28;
+  --accent-terracotta: #c84228;
+  --border-subtle: rgba(23, 92, 60, 0.18);
+  --border-card: rgba(20, 54, 37, 0.1);
+  --glow-hero: radial-gradient(circle at 60% 35%, rgba(23, 92, 60, 0.12), rgba(198, 141, 35, 0.08) 45%, transparent 72%);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.35s ease, color 0.35s ease;
+  overflow-x: hidden;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-script-gold {
+  font-family: var(--font-script);
+}
+
+/* Subtle diamond texture matching the physical business card */
+.card-diamond-texture {
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.025) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.025) 75%);
+  background-size: 28px 28px;
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+}
+
+/* 3D Card Flip Helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Custom Range Slider */
+input[type='range'].coach-slider {
+  accent-color: var(--accent-gold);
+}
