@@ -95,7 +95,7 @@ export default function TransformationSection() {
                 <div className="text-xs font-semibold" style={{ color: 'var(--text-secondary)' }}>
                   {stat.label}
                 </div>
-                <div className="h-1.5 w-full rounded-full overflow-hidden bg-black/20">
+                <div className="h-1.5 w-full rounded-full overflow-hidden" style={{ backgroundColor: 'var(--border-card)' }}>
                   <div
                     className="h-full rounded-full transition-all duration-300"
                     style={{ width: `${stat.val}%`, backgroundColor: stat.color }}

@@ -21,7 +21,7 @@ export default function Navbar({ theme, toggleTheme, lang, toggleLang }) {
     <header
       className="sticky top-0 z-50 backdrop-blur-xl border-b transition-colors duration-300"
       style={{
-        backgroundColor: theme === 'dark' ? 'rgba(16, 18, 20, 0.86)' : 'rgba(247, 249, 246, 0.88)',
+        backgroundColor: theme === 'dark' ? 'rgba(16, 18, 20, 0.86)' : 'rgba(255, 255, 255, 0.92)',
         borderColor: 'var(--border-subtle)',
       }}
     >

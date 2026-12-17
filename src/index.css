@@ -25,12 +25,13 @@
   --glow-hero: radial-gradient(circle at 60% 35%, rgba(229, 180, 84, 0.14), rgba(47, 179, 115, 0.08) 45%, transparent 72%);
 }
 
-/* Botanical Emerald Theme (Inspired by Back of Card) */
+/* Botanical Emerald & White Theme (Default — Inspired by Back of Card) */
+:root,
 [data-theme="light"] {
-  --bg-primary: #f7f9f6;
-  --bg-secondary: #eef3ec;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f9f7;
   --bg-card: #ffffff;
-  --bg-elevated: #f2f6f0;
+  --bg-elevated: #f3f7f4;
   --text-primary: #143625;
   --text-secondary: #375746;
   --text-muted: #5d7868;
@@ -39,9 +40,9 @@
   --accent-emerald: #175c3c;
   --accent-emerald-deep: #0f3f28;
   --accent-terracotta: #c84228;
-  --border-subtle: rgba(23, 92, 60, 0.18);
+  --border-subtle: rgba(23, 92, 60, 0.16);
   --border-card: rgba(20, 54, 37, 0.1);
-  --glow-hero: radial-gradient(circle at 60% 35%, rgba(23, 92, 60, 0.12), rgba(198, 141, 35, 0.08) 45%, transparent 72%);
+  --glow-hero: radial-gradient(circle at 60% 35%, rgba(23, 92, 60, 0.06), rgba(198, 141, 35, 0.05) 45%, transparent 72%);
 }
 
 html {

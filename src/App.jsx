@@ -12,7 +12,7 @@ import FooterAndFloatingCTA from './components/FooterAndFloatingCTA';
 import CanvasErrorBoundary from './components/CanvasErrorBoundary';
 
 export default function App() {
-  const [theme, setTheme] = useState('dark');
+  const [theme, setTheme] = useState('light');
   const [lang, setLang] = useState('en');
   const [selectedZoneId, setSelectedZoneId] = useState('brain');
 
